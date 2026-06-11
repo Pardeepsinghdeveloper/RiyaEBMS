@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "6s1nL5tGf8U=",
+  "success": true,
+  "projectFilePath": "D:\\AWSProjects\\PardeepAPI\\PardeepAPI\\PardeepAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\731376\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\731376\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

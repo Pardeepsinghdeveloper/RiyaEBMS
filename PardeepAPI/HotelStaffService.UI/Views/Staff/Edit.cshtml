@@ -1,0 +1,51 @@
+@model HotelStaffService.Application.DTOs.CreateUpdateStaffMemberDto
+
+@{
+    ViewData["Title"] = "Edit Staff";
+}
+
+<h1>Edit Staff</h1>
+
+<form method="post">
+    <div class="mb-3">
+        <label class="form-label">Employee Code</label>
+        <input class="form-control" asp-for="EmployeeCode" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">First Name</label>
+        <input class="form-control" asp-for="FirstName" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Last Name</label>
+        <input class="form-control" asp-for="LastName" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input class="form-control" asp-for="Email" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Phone</label>
+        <input class="form-control" asp-for="PhoneNumber" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Department</label>
+        <input class="form-control" asp-for="Department" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Designation</label>
+        <input class="form-control" asp-for="Designation" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Salary</label>
+        <input class="form-control" asp-for="Salary" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Joining Date</label>
+        <input class="form-control" asp-for="JoiningDate" type="date" />
+    </div>
+    <div class="mb-3 form-check">
+        <input class="form-check-input" asp-for="IsActive" />
+        <label class="form-check-label">Is Active</label>
+    </div>
+    <button class="btn btn-danger" type="submit">Save</button>
+</form>

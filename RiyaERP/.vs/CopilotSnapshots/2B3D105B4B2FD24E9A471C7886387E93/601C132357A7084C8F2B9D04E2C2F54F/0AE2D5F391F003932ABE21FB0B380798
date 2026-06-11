@@ -1,0 +1,26 @@
+﻿using MediatR;
+using EmployeeService.Domain.Entities;
+using EmployeeService.Infrastructure.Persistence;
+
+namespace EmployeeService.Application.Employees.Handlers;
+
+public class CreateEmployeeHandler : IRequestHandler<CreateEmployeeCommand, int>
+{
+    private readonly EmployeeDbContext _db;
+
+    public CreateEmployeeHandler(EmployeeDbContext db) => _db = db;
+
+    public async Task<int> Handle(CreateEmployeeCommand request, CancellationToken cancellationToken)
+    {
+        var entity = new Employee
+        {
+            FirstName = request.FirstName,
+            LastName = request.LastName,
+            Role = request.Role,
+            Branch = request.Branch
+        };
+        _db.Employees.Add(entity);
+        await _db.SaveChangesAsync(cancellationToken);
+        return entity.Id;
+    }
+}

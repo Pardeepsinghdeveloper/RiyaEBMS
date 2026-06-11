@@ -1,0 +1,11 @@
+D:\AWSProjects\PardeepAPI\HotelStaffService.Domain\bin\Debug\net8.0\HotelStaffService.Domain.deps.json
+D:\AWSProjects\PardeepAPI\HotelStaffService.Domain\bin\Debug\net8.0\HotelStaffService.Domain.dll
+D:\AWSProjects\PardeepAPI\HotelStaffService.Domain\bin\Debug\net8.0\HotelStaffService.Domain.pdb
+D:\AWSProjects\PardeepAPI\HotelStaffService.Domain\obj\Debug\net8.0\HotelStaffService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\AWSProjects\PardeepAPI\HotelStaffService.Domain\obj\Debug\net8.0\HotelStaffService.Domain.AssemblyInfoInputs.cache
+D:\AWSProjects\PardeepAPI\HotelStaffService.Domain\obj\Debug\net8.0\HotelStaffService.Domain.AssemblyInfo.cs
+D:\AWSProjects\PardeepAPI\HotelStaffService.Domain\obj\Debug\net8.0\HotelStaffService.Domain.csproj.CoreCompileInputs.cache
+D:\AWSProjects\PardeepAPI\HotelStaffService.Domain\obj\Debug\net8.0\HotelStaffService.Domain.dll
+D:\AWSProjects\PardeepAPI\HotelStaffService.Domain\obj\Debug\net8.0\refint\HotelStaffService.Domain.dll
+D:\AWSProjects\PardeepAPI\HotelStaffService.Domain\obj\Debug\net8.0\HotelStaffService.Domain.pdb
+D:\AWSProjects\PardeepAPI\HotelStaffService.Domain\obj\Debug\net8.0\ref\HotelStaffService.Domain.dll

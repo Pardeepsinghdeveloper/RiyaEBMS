@@ -1,0 +1,15 @@
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\obj\Debug\net8.0\HotelStaffService.Application.csproj.AssemblyReference.cache
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\obj\Debug\net8.0\HotelStaffService.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\obj\Debug\net8.0\HotelStaffService.Application.AssemblyInfoInputs.cache
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\obj\Debug\net8.0\HotelStaffService.Application.AssemblyInfo.cs
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\obj\Debug\net8.0\HotelStaffService.Application.csproj.CoreCompileInputs.cache
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\bin\Debug\net8.0\HotelStaffService.Application.deps.json
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\bin\Debug\net8.0\HotelStaffService.Application.dll
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\bin\Debug\net8.0\HotelStaffService.Application.pdb
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\bin\Debug\net8.0\HotelStaffService.Domain.dll
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\bin\Debug\net8.0\HotelStaffService.Domain.pdb
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\obj\Debug\net8.0\HotelSta.8D895232.Up2Date
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\obj\Debug\net8.0\HotelStaffService.Application.dll
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\obj\Debug\net8.0\refint\HotelStaffService.Application.dll
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\obj\Debug\net8.0\HotelStaffService.Application.pdb
+D:\AWSProjects\PardeepAPI\HotelStaffService.Application\obj\Debug\net8.0\ref\HotelStaffService.Application.dll

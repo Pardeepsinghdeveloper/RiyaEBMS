@@ -1,0 +1,44 @@
+@model HotelStaffService.Application.Common.PagedResult<HotelStaffService.Application.DTOs.StaffMemberDto>
+
+@{
+    ViewData["Title"] = "Staff List";
+}
+
+<h1>Staff List</h1>
+
+<p>
+    <a class="btn btn-danger" href="/Staff/Create">Create New</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Employee Code</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Designation</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+    @if (Model?.Items != null)
+    {
+        foreach (var s in Model.Items)
+        {
+            <tr>
+                <td>@s.EmployeeCode</td>
+                <td>@s.FirstName @s.LastName</td>
+                <td>@s.Department</td>
+                <td>@s.Designation</td>
+                <td>
+                    <a class="btn btn-sm btn-outline-danger" href="/Staff/Details/@s.Id">Details</a>
+                    <a class="btn btn-sm btn-outline-danger" href="/Staff/Edit/@s.Id">Edit</a>
+                    <form method="post" action="/Staff/Delete/@s.Id" style="display:inline-block">
+                        <button type="submit" class="btn btn-sm btn-danger">Delete</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    }
+    </tbody>
+</table>

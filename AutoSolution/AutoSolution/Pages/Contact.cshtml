@@ -1,0 +1,231 @@
+﻿@page
+@model AutoSolution.Pages.ContactModel
+@{
+    ViewData["Title"] = "Contact Us";
+}
+
+<section class="contact-hero py-5 mt-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="text-muted">We're here to help — reach out and we'll get back to you fast</p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+
+            <!-- CONTACT FORM -->
+            <div class="col-lg-7">
+                <div class="contact-card h-100">
+
+                    @if (Model.EmailSent)
+                    {
+                        <div class="success-banner">
+                            <i class="bi bi-check-circle-fill me-2"></i>
+                            Message sent! We'll be in touch shortly.
+                        </div>
+                    }
+
+                    @if (Model.ErrorMessage != null)
+                    {
+                        <div class="alert alert-danger">
+                            <i class="bi bi-exclamation-triangle me-2"></i>@Model.ErrorMessage
+                        </div>
+                    }
+
+                    <h5 class="mb-4 fw-semibold">Send Us a Message</h5>
+
+                    <form method="post" id="contactForm" novalidate>
+                        @Html.AntiForgeryToken()
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input asp-for="Name" class="form-control" placeholder="Your Name" />
+                                    <label asp-for="Name">Your Name</label>
+                                    <span asp-validation-for="Name" class="text-danger small"></span>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input asp-for="Phone" class="form-control" placeholder="Phone Number" />
+                                    <label asp-for="Phone">Phone Number</label>
+                                </div>
+                            </div>
+
+                            <div class="col-md-12">
+                                <div class="form-floating">
+                                    <input asp-for="Email" type="email" class="form-control" placeholder="Email Address" />
+                                    <label asp-for="Email">Email Address</label>
+                                    <span asp-validation-for="Email" class="text-danger small"></span>
+                                </div>
+                            </div>
+
+                            <div class="col-md-12">
+                                <div class="form-floating">
+                                    <textarea asp-for="Message" class="form-control" placeholder="Your message" style="height:130px"></textarea>
+                                    <label asp-for="Message">Your Message</label>
+                                    <span asp-validation-for="Message" class="text-danger small"></span>
+                                </div>
+                            </div>
+
+                            <div class="col-12 d-flex flex-wrap gap-3 align-items-center">
+                                <button type="submit" class="btn btn-primary px-4 py-2" id="submitBtn">
+                                    <span class="btn-text"><i class="bi bi-send me-2"></i>Send Message</span>
+                                    <span class="btn-loading d-none">
+                                        <span class="spinner-border spinner-border-sm me-2"></span>Sending...
+                                    </span>
+                                </button>
+
+                                <a href="https://wa.me/61411594101" target="_blank" class="whatsapp-btn">
+                                    <i class="bi bi-whatsapp me-2"></i>Chat on WhatsApp
+                                </a>
+                            </div>
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- CONTACT INFO -->
+            <div class="col-lg-5">
+                <div class="contact-info-card h-100">
+                    <h5 class="mb-4 fw-semibold">Contact Details</h5>
+
+                    <div class="info-item">
+                        <div class="info-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                        <div>
+                            <strong>Address</strong>
+                            <p>3/11 Belvedere Dr, Park Ridge QLD 4125, Australia</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon"><i class="bi bi-telephone-fill"></i></div>
+                        <div>
+                            <strong>Phone</strong>
+                            <p><a href="tel:0734168314">07 3416 8314</a> &nbsp;|&nbsp; <a href="tel:0470660885">0470 660 885</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon"><i class="bi bi-envelope-fill"></i></div>
+                        <div>
+                            <strong>Email</strong>
+                            <p><a href="mailto:khalsaservice51@gmail.com">khalsaservice51@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon"><i class="bi bi-clock-fill"></i></div>
+                        <div>
+                            <strong>Hours</strong>
+                            <p>Mon – Sat: 8:00 AM – 5:00 PM</p>
+                        </div>
+                    </div>
+
+                    <!-- Google Maps embed -->
+                    <div class="mt-4 rounded overflow-hidden" style="height:200px;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3539.5!2d153.04!3d-27.72!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjfCsDQzJzEyLjAiUyAxNTPCsDAyJzI0LjAiRQ!5e0!3m2!1sen!2sau!4v1"
+                            width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade" title="Khalsa Motors Location">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        document.getElementById('contactForm')?.addEventListener('submit', function () {
+            const btn = document.getElementById('submitBtn');
+            btn.querySelector('.btn-text').classList.add('d-none');
+            btn.querySelector('.btn-loading').classList.remove('d-none');
+            btn.disabled = true;
+        });
+    </script>
+}
+
+<style>
+    .contact-card {
+        background: #fff;
+        border-radius: 18px;
+        padding: 36px;
+        box-shadow: 0 12px 40px rgba(0,0,0,.08);
+    }
+
+    .contact-info-card {
+        background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%);
+        border-radius: 18px;
+        padding: 36px;
+        color: #fff;
+    }
+
+        .contact-info-card h5,
+        .contact-info-card strong {
+            color: #fff;
+        }
+
+        .contact-info-card p,
+        .contact-info-card a {
+            color: rgba(255,255,255,.85);
+            text-decoration: none;
+            margin: 0;
+        }
+
+            .contact-info-card a:hover {
+                color: #fff;
+                text-decoration: underline;
+            }
+
+    .info-item {
+        display: flex;
+        gap: 16px;
+        align-items: flex-start;
+        margin-bottom: 24px;
+    }
+
+    .info-icon {
+        width: 42px;
+        height: 42px;
+        background: rgba(255,255,255,.2);
+        border-radius: 10px;
+        display: grid;
+        place-items: center;
+        font-size: 1.1rem;
+        flex-shrink: 0;
+    }
+
+    .success-banner {
+        background: #d1fae5;
+        color: #065f46;
+        border: 1px solid #6ee7b7;
+        border-radius: 10px;
+        padding: 14px 18px;
+        margin-bottom: 20px;
+        font-weight: 500;
+    }
+
+    .whatsapp-btn {
+        background: #25D366;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 8px;
+        display: inline-flex;
+        align-items: center;
+        font-weight: 600;
+        text-decoration: none;
+        transition: .25s ease;
+    }
+
+        .whatsapp-btn:hover {
+            background: #1ebe5d;
+            color: #fff;
+            transform: translateY(-2px);
+        }
+</style>

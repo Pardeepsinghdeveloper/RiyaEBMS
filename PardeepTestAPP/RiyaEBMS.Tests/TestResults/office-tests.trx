@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="92c342b6-dcc9-4076-acb6-5905b00ccab1" name="731376@ADHRTTITLC355 2026-06-03 15:59:39" runUser="RIYATRAVELS\731376" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-06-03T15:59:39.8002478+05:30" queuing="2026-06-03T15:59:39.8002482+05:30" start="2026-06-03T15:59:37.8683863+05:30" finish="2026-06-03T15:59:40.2708394+05:30" />
+  <TestSettings name="default" id="62f84147-7160-4588-b909-c1a0aaeb68d1">
+    <Deployment runDeploymentRoot="731376_ADHRTTITLC355_2026-06-03_15_59_39" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="cecf0f8a-da62-41d5-a086-172b23cd9a7f" testId="07855d5f-b16b-332c-9672-8ff63d2c121c" testName="PardeepTestAPP.Tests.OfficeServiceTests.UpdateAsync_Should_Return_Null_When_NotFound" computerName="ADHRTTITLC355" duration="00:00:00.0028333" startTime="2026-06-03T15:59:39.7306836+05:30" endTime="2026-06-03T15:59:39.7308023+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cecf0f8a-da62-41d5-a086-172b23cd9a7f" />
+    <UnitTestResult executionId="aa77df35-0bf2-4908-b860-836c402d1fce" testId="e9deec25-9f39-4426-c3a1-05cda1160aa9" testName="PardeepTestAPP.Tests.OfficeValidationTests.CreateOfficeRequestDtoValidator_Should_Fail_When_DataIsMissing" computerName="ADHRTTITLC355" duration="00:00:00.1007443" startTime="2026-06-03T15:59:39.5329419+05:30" endTime="2026-06-03T15:59:39.6421105+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aa77df35-0bf2-4908-b860-836c402d1fce" />
+    <UnitTestResult executionId="67ba945b-6475-4bf9-abb4-670a194eebef" testId="6059840b-f2af-f006-7170-1eb20381e8a0" testName="PardeepTestAPP.Tests.OfficeControllerTests.Create_ReturnsBadRequest_WhenModelIsInvalid" computerName="ADHRTTITLC355" duration="00:00:00.0042015" startTime="2026-06-03T15:59:39.6301470+05:30" endTime="2026-06-03T15:59:39.6347772+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="67ba945b-6475-4bf9-abb4-670a194eebef" />
+    <UnitTestResult executionId="3ffcf03b-91b5-4119-960a-2d77a7f28b47" testId="07b17111-01a9-1f2f-0ec1-13b2b3778cd2" testName="PardeepTestAPP.Tests.OrganizationsControllerTests.Update_ReturnsOk_WhenExists" computerName="ADHRTTITLC355" duration="00:00:00.0054020" startTime="2026-06-03T15:59:39.6131316+05:30" endTime="2026-06-03T15:59:39.6132388+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3ffcf03b-91b5-4119-960a-2d77a7f28b47" />
+    <UnitTestResult executionId="9cfcd0ca-55be-4d78-9b92-800f73b475cb" testId="fe253747-6013-e7f8-c43c-8621aff6b209" testName="PardeepTestAPP.Tests.OfficeControllerTests.Update_ReturnsNotFound_WhenOfficeMissing" computerName="ADHRTTITLC355" duration="00:00:00.0875688" startTime="2026-06-03T15:59:39.5334288+05:30" endTime="2026-06-03T15:59:39.6292388+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9cfcd0ca-55be-4d78-9b92-800f73b475cb" />
+    <UnitTestResult executionId="2783002c-7b36-4e25-a1f8-485d1b6d8fd4" testId="8a569282-2abb-7e99-64fa-c08012318bf8" testName="PardeepTestAPP.Tests.OfficeServiceTests.CreateAsync_Should_Return_OfficeDetails_With_OfficeCode" computerName="ADHRTTITLC355" duration="00:00:00.0340022" startTime="2026-06-03T15:59:39.5302880+05:30" endTime="2026-06-03T15:59:39.5890078+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2783002c-7b36-4e25-a1f8-485d1b6d8fd4" />
+    <UnitTestResult executionId="d2011731-9e56-4791-861a-1439ae49508e" testId="cf97c63f-d1e3-655d-64c2-636e2e9939d7" testName="PardeepTestAPP.Tests.OrganizationsControllerTests.Create_ReturnsCreatedAtAction" computerName="ADHRTTITLC355" duration="00:00:00.0275188" startTime="2026-06-03T15:59:39.5332419+05:30" endTime="2026-06-03T15:59:39.5769294+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d2011731-9e56-4791-861a-1439ae49508e" />
+    <UnitTestResult executionId="71e16cc4-3e0e-4767-af38-157a5ee6136e" testId="c35235ec-34d9-84c2-0bcb-2bf1ff38eedd" testName="PardeepTestAPP.Tests.OfficeServiceTests.SearchAsync_Should_Return_Filtered_Results" computerName="ADHRTTITLC355" duration="00:00:00.0710571" startTime="2026-06-03T15:59:39.6129329+05:30" endTime="2026-06-03T15:59:39.7303553+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="71e16cc4-3e0e-4767-af38-157a5ee6136e" />
+    <UnitTestResult executionId="e287fbce-2af1-413f-86ea-52e2241ba1df" testId="94814562-d220-15c5-f127-763803b658e5" testName="PardeepTestAPP.Tests.OfficeValidationTests.UpdateOfficeRequestDtoValidator_Should_Fail_When_IdIsInvalid" computerName="ADHRTTITLC355" duration="00:00:00.0013906" startTime="2026-06-03T15:59:39.7289923+05:30" endTime="2026-06-03T15:59:39.7291527+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e287fbce-2af1-413f-86ea-52e2241ba1df" />
+    <UnitTestResult executionId="fd991e8f-5fd1-43c1-847a-afd1f975daae" testId="aa2d6851-3f44-4b35-de16-159ba33b6ab9" testName="PardeepTestAPP.Tests.ValuesControllerTests.TestGet" computerName="ADHRTTITLC355" duration="00:00:00.6185781" startTime="2026-06-03T15:59:39.5331506+05:30" endTime="2026-06-03T15:59:40.1602734+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fd991e8f-5fd1-43c1-847a-afd1f975daae" />
+    <UnitTestResult executionId="9c8bd25a-4ca2-49df-bf51-17269dcd29cf" testId="f4790dc5-1d10-89bf-3504-e4b6fcaa779f" testName="PardeepTestAPP.Tests.OfficeValidationTests.CreateOfficeRequestDtoValidator_Should_Pass_When_DataIsValid" computerName="ADHRTTITLC355" duration="00:00:00.0011960" startTime="2026-06-03T15:59:39.7298524+05:30" endTime="2026-06-03T15:59:39.7300361+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9c8bd25a-4ca2-49df-bf51-17269dcd29cf" />
+    <UnitTestResult executionId="87f7687f-ca44-4006-82bd-96d7da99856a" testId="8c957fe3-badf-c3ed-6371-e2cb2cb516dc" testName="PardeepTestAPP.Tests.OfficeControllerTests.Create_ReturnsCreatedAtAction_WhenModelIsValid" computerName="ADHRTTITLC355" duration="00:00:00.0044029" startTime="2026-06-03T15:59:39.6353075+05:30" endTime="2026-06-03T15:59:39.6389330+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="87f7687f-ca44-4006-82bd-96d7da99856a" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="PardeepTestAPP.Tests.OrganizationsControllerTests.Create_ReturnsCreatedAtAction" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="cf97c63f-d1e3-655d-64c2-636e2e9939d7">
+      <Execution id="d2011731-9e56-4791-861a-1439ae49508e" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.OrganizationsControllerTests" name="Create_ReturnsCreatedAtAction" />
+    </UnitTest>
+    <UnitTest name="PardeepTestAPP.Tests.OfficeControllerTests.Create_ReturnsBadRequest_WhenModelIsInvalid" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="6059840b-f2af-f006-7170-1eb20381e8a0">
+      <Execution id="67ba945b-6475-4bf9-abb4-670a194eebef" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.OfficeControllerTests" name="Create_ReturnsBadRequest_WhenModelIsInvalid" />
+    </UnitTest>
+    <UnitTest name="PardeepTestAPP.Tests.OfficeServiceTests.SearchAsync_Should_Return_Filtered_Results" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="c35235ec-34d9-84c2-0bcb-2bf1ff38eedd">
+      <Execution id="71e16cc4-3e0e-4767-af38-157a5ee6136e" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.OfficeServiceTests" name="SearchAsync_Should_Return_Filtered_Results" />
+    </UnitTest>
+    <UnitTest name="PardeepTestAPP.Tests.OfficeServiceTests.UpdateAsync_Should_Return_Null_When_NotFound" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="07855d5f-b16b-332c-9672-8ff63d2c121c">
+      <Execution id="cecf0f8a-da62-41d5-a086-172b23cd9a7f" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.OfficeServiceTests" name="UpdateAsync_Should_Return_Null_When_NotFound" />
+    </UnitTest>
+    <UnitTest name="PardeepTestAPP.Tests.ValuesControllerTests.TestGet" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="aa2d6851-3f44-4b35-de16-159ba33b6ab9">
+      <Execution id="fd991e8f-5fd1-43c1-847a-afd1f975daae" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.ValuesControllerTests" name="TestGet" />
+    </UnitTest>
+    <UnitTest name="PardeepTestAPP.Tests.OfficeValidationTests.CreateOfficeRequestDtoValidator_Should_Pass_When_DataIsValid" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="f4790dc5-1d10-89bf-3504-e4b6fcaa779f">
+      <Execution id="9c8bd25a-4ca2-49df-bf51-17269dcd29cf" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.OfficeValidationTests" name="CreateOfficeRequestDtoValidator_Should_Pass_When_DataIsValid" />
+    </UnitTest>
+    <UnitTest name="PardeepTestAPP.Tests.OrganizationsControllerTests.Update_ReturnsOk_WhenExists" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="07b17111-01a9-1f2f-0ec1-13b2b3778cd2">
+      <Execution id="3ffcf03b-91b5-4119-960a-2d77a7f28b47" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.OrganizationsControllerTests" name="Update_ReturnsOk_WhenExists" />
+    </UnitTest>
+    <UnitTest name="PardeepTestAPP.Tests.OfficeServiceTests.CreateAsync_Should_Return_OfficeDetails_With_OfficeCode" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="8a569282-2abb-7e99-64fa-c08012318bf8">
+      <Execution id="2783002c-7b36-4e25-a1f8-485d1b6d8fd4" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.OfficeServiceTests" name="CreateAsync_Should_Return_OfficeDetails_With_OfficeCode" />
+    </UnitTest>
+    <UnitTest name="PardeepTestAPP.Tests.OfficeControllerTests.Create_ReturnsCreatedAtAction_WhenModelIsValid" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="8c957fe3-badf-c3ed-6371-e2cb2cb516dc">
+      <Execution id="87f7687f-ca44-4006-82bd-96d7da99856a" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.OfficeControllerTests" name="Create_ReturnsCreatedAtAction_WhenModelIsValid" />
+    </UnitTest>
+    <UnitTest name="PardeepTestAPP.Tests.OfficeControllerTests.Update_ReturnsNotFound_WhenOfficeMissing" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="fe253747-6013-e7f8-c43c-8621aff6b209">
+      <Execution id="9cfcd0ca-55be-4d78-9b92-800f73b475cb" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.OfficeControllerTests" name="Update_ReturnsNotFound_WhenOfficeMissing" />
+    </UnitTest>
+    <UnitTest name="PardeepTestAPP.Tests.OfficeValidationTests.UpdateOfficeRequestDtoValidator_Should_Fail_When_IdIsInvalid" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="94814562-d220-15c5-f127-763803b658e5">
+      <Execution id="e287fbce-2af1-413f-86ea-52e2241ba1df" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.OfficeValidationTests" name="UpdateOfficeRequestDtoValidator_Should_Fail_When_IdIsInvalid" />
+    </UnitTest>
+    <UnitTest name="PardeepTestAPP.Tests.OfficeValidationTests.CreateOfficeRequestDtoValidator_Should_Fail_When_DataIsMissing" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="e9deec25-9f39-4426-c3a1-05cda1160aa9">
+      <Execution id="aa77df35-0bf2-4908-b860-836c402d1fce" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.OfficeValidationTests" name="CreateOfficeRequestDtoValidator_Should_Fail_When_DataIsMissing" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="07855d5f-b16b-332c-9672-8ff63d2c121c" executionId="cecf0f8a-da62-41d5-a086-172b23cd9a7f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e9deec25-9f39-4426-c3a1-05cda1160aa9" executionId="aa77df35-0bf2-4908-b860-836c402d1fce" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6059840b-f2af-f006-7170-1eb20381e8a0" executionId="67ba945b-6475-4bf9-abb4-670a194eebef" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="07b17111-01a9-1f2f-0ec1-13b2b3778cd2" executionId="3ffcf03b-91b5-4119-960a-2d77a7f28b47" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fe253747-6013-e7f8-c43c-8621aff6b209" executionId="9cfcd0ca-55be-4d78-9b92-800f73b475cb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8a569282-2abb-7e99-64fa-c08012318bf8" executionId="2783002c-7b36-4e25-a1f8-485d1b6d8fd4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cf97c63f-d1e3-655d-64c2-636e2e9939d7" executionId="d2011731-9e56-4791-861a-1439ae49508e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c35235ec-34d9-84c2-0bcb-2bf1ff38eedd" executionId="71e16cc4-3e0e-4767-af38-157a5ee6136e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="94814562-d220-15c5-f127-763803b658e5" executionId="e287fbce-2af1-413f-86ea-52e2241ba1df" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aa2d6851-3f44-4b35-de16-159ba33b6ab9" executionId="fd991e8f-5fd1-43c1-847a-afd1f975daae" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f4790dc5-1d10-89bf-3504-e4b6fcaa779f" executionId="9c8bd25a-4ca2-49df-bf51-17269dcd29cf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8c957fe3-badf-c3ed-6371-e2cb2cb516dc" executionId="87f7687f-ca44-4006-82bd-96d7da99856a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="12" executed="12" passed="12" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.5+1b188a7b0a (64-bit .NET 10.0.3)&#xD;
+[xUnit.net 00:00:00.22]   Discovering: PardeepTestAPP.Tests&#xD;
+[xUnit.net 00:00:00.31]   Discovered:  PardeepTestAPP.Tests&#xD;
+[xUnit.net 00:00:00.36]   Starting:    PardeepTestAPP.Tests&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Production&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting  GET https://apigateway-t2yh6sjnmk-test-invoke-stage/api/values - - 0&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'PardeepTestAPP.Repos.Controllers.ValuesController.Get (PardeepTestAPP)'&#xD;
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]&#xD;
+      Route matched with {action = "Get", controller = "Values"}. Executing controller action with signature System.Collections.Generic.IEnumerable`1[System.String] Get() on controller PardeepTestAPP.Repos.Controllers.ValuesController (PardeepTestAPP).&#xD;
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]&#xD;
+      Executing ObjectResult, writing value of type 'System.String[]'.&#xD;
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]&#xD;
+      Executed action PardeepTestAPP.Repos.Controllers.ValuesController.Get (PardeepTestAPP) in 27.4629ms&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'PardeepTestAPP.Repos.Controllers.ValuesController.Get (PardeepTestAPP)'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished  GET https://apigateway-t2yh6sjnmk-test-invoke-stage/api/values - 200 - application/json;+charset=utf-8 110.0160ms&#xD;
+[xUnit.net 00:00:01.05]   Finished:    PardeepTestAPP.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

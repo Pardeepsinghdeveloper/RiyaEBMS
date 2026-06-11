@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="63c26f37-7c02-4860-813b-a90f8054cc8c" name="731376@ADHRTTITLC355 2026-06-03 15:28:58" runUser="RIYATRAVELS\731376" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-06-03T15:28:58.2348216+05:30" queuing="2026-06-03T15:28:58.2348220+05:30" start="2026-06-03T15:28:55.1421288+05:30" finish="2026-06-03T15:28:58.4444931+05:30" />
+  <TestSettings name="default" id="202aa65e-c14a-4140-8ce2-37c9fde31f00">
+    <Deployment runDeploymentRoot="731376_ADHRTTITLC355_2026-06-03_15_28_58" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="1c3b80d8-5d26-4c1d-a50d-0f50c6085198" testId="07b17111-01a9-1f2f-0ec1-13b2b3778cd2" testName="PardeepTestAPP.Tests.OrganizationsControllerTests.Update_ReturnsOk_WhenExists" computerName="ADHRTTITLC355" duration="00:00:00.0165587" startTime="2026-06-03T15:28:57.3234438+05:30" endTime="2026-06-03T15:28:57.3236317+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1c3b80d8-5d26-4c1d-a50d-0f50c6085198" />
+    <UnitTestResult executionId="8cbfd430-73af-4526-8f56-5d29d102f3f5" testId="aa2d6851-3f44-4b35-de16-159ba33b6ab9" testName="PardeepTestAPP.Tests.ValuesControllerTests.TestGet" computerName="ADHRTTITLC355" duration="00:00:01.1043380" startTime="2026-06-03T15:28:57.2242846+05:30" endTime="2026-06-03T15:28:58.3383351+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8cbfd430-73af-4526-8f56-5d29d102f3f5" />
+    <UnitTestResult executionId="056ec678-cf6c-4c35-be18-ef02906520ea" testId="cf97c63f-d1e3-655d-64c2-636e2e9939d7" testName="PardeepTestAPP.Tests.OrganizationsControllerTests.Create_ReturnsCreatedAtAction" computerName="ADHRTTITLC355" duration="00:00:00.0681338" startTime="2026-06-03T15:28:57.2274692+05:30" endTime="2026-06-03T15:28:57.3057643+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="056ec678-cf6c-4c35-be18-ef02906520ea" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="PardeepTestAPP.Tests.OrganizationsControllerTests.Create_ReturnsCreatedAtAction" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="cf97c63f-d1e3-655d-64c2-636e2e9939d7">
+      <Execution id="056ec678-cf6c-4c35-be18-ef02906520ea" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.OrganizationsControllerTests" name="Create_ReturnsCreatedAtAction" />
+    </UnitTest>
+    <UnitTest name="PardeepTestAPP.Tests.ValuesControllerTests.TestGet" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="aa2d6851-3f44-4b35-de16-159ba33b6ab9">
+      <Execution id="8cbfd430-73af-4526-8f56-5d29d102f3f5" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.ValuesControllerTests" name="TestGet" />
+    </UnitTest>
+    <UnitTest name="PardeepTestAPP.Tests.OrganizationsControllerTests.Update_ReturnsOk_WhenExists" storage="d:\awsprojects\pardeeptestapp\pardeeptestapp.tests\bin\debug\net10.0\pardeeptestapp.tests.dll" id="07b17111-01a9-1f2f-0ec1-13b2b3778cd2">
+      <Execution id="1c3b80d8-5d26-4c1d-a50d-0f50c6085198" />
+      <TestMethod codeBase="d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0\PardeepTestAPP.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="PardeepTestAPP.Tests.OrganizationsControllerTests" name="Update_ReturnsOk_WhenExists" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="07b17111-01a9-1f2f-0ec1-13b2b3778cd2" executionId="1c3b80d8-5d26-4c1d-a50d-0f50c6085198" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aa2d6851-3f44-4b35-de16-159ba33b6ab9" executionId="8cbfd430-73af-4526-8f56-5d29d102f3f5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cf97c63f-d1e3-655d-64c2-636e2e9939d7" executionId="056ec678-cf6c-4c35-be18-ef02906520ea" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="3" executed="3" passed="3" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.5+1b188a7b0a (64-bit .NET 10.0.3)&#xD;
+[xUnit.net 00:00:00.30]   Discovering: PardeepTestAPP.Tests&#xD;
+[xUnit.net 00:00:00.41]   Discovered:  PardeepTestAPP.Tests&#xD;
+[xUnit.net 00:00:00.46]   Starting:    PardeepTestAPP.Tests&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Production&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: d:\AWSProjects\PardeepTestAPP\PardeepTestAPP.Tests\bin\Debug\net10.0&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting  GET https://apigateway-t2yh6sjnmk-test-invoke-stage/api/values - - 0&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'PardeepTestAPP.Repos.Controllers.ValuesController.Get (PardeepTestAPP)'&#xD;
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]&#xD;
+      Route matched with {action = "Get", controller = "Values"}. Executing controller action with signature System.Collections.Generic.IEnumerable`1[System.String] Get() on controller PardeepTestAPP.Repos.Controllers.ValuesController (PardeepTestAPP).&#xD;
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]&#xD;
+      Executing ObjectResult, writing value of type 'System.String[]'.&#xD;
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]&#xD;
+      Executed action PardeepTestAPP.Repos.Controllers.ValuesController.Get (PardeepTestAPP) in 25.3257ms&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'PardeepTestAPP.Repos.Controllers.ValuesController.Get (PardeepTestAPP)'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished  GET https://apigateway-t2yh6sjnmk-test-invoke-stage/api/values - 200 - application/json;+charset=utf-8 115.3865ms&#xD;
+[xUnit.net 00:00:01.63]   Finished:    PardeepTestAPP.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

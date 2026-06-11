@@ -1,0 +1,85 @@
+﻿using Microsoft.EntityFrameworkCore;
+using Serilog;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.IdentityModel.Tokens;
+using System.Text;
+using EmployeeService.Infrastructure.Persistence;
+using EmployeeService.Application.Employees.Handlers;
+
+var builder = WebApplication.CreateBuilder(args);
+
+Log.Logger = new LoggerConfiguration()
+    .ReadFrom.Configuration(builder.Configuration)
+    .Enrich.FromLogContext()
+    .WriteTo.Console()
+    .CreateLogger();
+
+builder.Host.UseSerilog();
+
+builder.Services.AddControllers();
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
+builder.Services.AddDbContext<EmployeeDbContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("EmployeeDb")));
+
+// MediatR, AutoMapper, FluentValidation
+builder.Services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(typeof(CreateEmployeeHandler).Assembly));
+builder.Services.AddAutoMapper(typeof(CreateEmployeeHandler).Assembly);
+
+// Infrastructure
+builder.Services.AddScoped<EmployeeService.Infrastructure.Repositories.IUnitOfWork, EmployeeService.Infrastructure.Repositories.UnitOfWork>();
+builder.Services.AddScoped<EmployeeService.Infrastructure.Repositories.IEmployeeRepository, EmployeeService.Infrastructure.Repositories.EmployeeRepository>();
+
+// JWT (demo key)
+var key = builder.Configuration["Jwt:Key"] ?? "employee_demo_key_change";
+var issuer = builder.Configuration["Jwt:Issuer"] ?? "RiyaERP";
+
+builder.Services.AddAuthentication(options =>
+{
+    options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
+    options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
+})
+.AddJwtBearer(options =>
+{
+    options.TokenValidationParameters = new TokenValidationParameters
+    {
+        ValidateIssuer = true,
+        ValidateAudience = false,
+        ValidateLifetime = true,
+        ValidateIssuerSigningKey = true,
+        ValidIssuer = issuer,
+        IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(key))
+    };
+});
+
+builder.Services.AddAuthorization();
+
+builder.Services.AddHealthChecks();
+
+var app = builder.Build();
+
+if (app.Environment.IsDevelopment())
+{
+    app.UseDeveloperExceptionPage();
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+
+app.UseHttpsRedirection();
+app.UseAuthentication();
+app.UseAuthorization();
+
+app.MapHealthChecks("/health");
+app.MapControllers();
+
+// Ensure DB
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<EmployeeDbContext>();
+    db.Database.EnsureCreated();
+}
+
+app.Run();
+
+// Domain and persistence moved to respective projects/files

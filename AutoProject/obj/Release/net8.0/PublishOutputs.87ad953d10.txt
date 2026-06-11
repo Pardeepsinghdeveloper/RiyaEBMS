@@ -1,0 +1,7 @@
+D:\AWSProjects\AutoProject\obj\Release\net8.0\PubTmp\Out\AutoProject.exe
+D:\AWSProjects\AutoProject\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+D:\AWSProjects\AutoProject\obj\Release\net8.0\PubTmp\Out\appsettings.json
+D:\AWSProjects\AutoProject\obj\Release\net8.0\PubTmp\Out\AutoProject.dll
+D:\AWSProjects\AutoProject\obj\Release\net8.0\PubTmp\Out\AutoProject.deps.json
+D:\AWSProjects\AutoProject\obj\Release\net8.0\PubTmp\Out\AutoProject.runtimeconfig.json
+D:\AWSProjects\AutoProject\obj\Release\net8.0\PubTmp\Out\AutoProject.pdb

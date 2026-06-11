@@ -1,0 +1,15 @@
+﻿RiyaERP - Starter workspace for a modular ERP using microservices.
+
+This workspace contains:
+- Razor Pages frontend (`RiyaERP` project)
+- A minimal `AuthService` microservice scaffold (src/AuthService)
+- `docker-compose.yml` to run services locally
+- Ocelot API Gateway configuration in `ocelot/ocelot.json`
+
+Next steps to extend:
+- Add other microservices (Employee, Inventory, etc.) under `src/`
+- Implement EF Core migrations and seed data
+- Add JWT authentication and role-based authorization
+- Add RabbitMQ for event-driven messaging
+- Add Redis and Hangfire
+- Add unit and integration tests

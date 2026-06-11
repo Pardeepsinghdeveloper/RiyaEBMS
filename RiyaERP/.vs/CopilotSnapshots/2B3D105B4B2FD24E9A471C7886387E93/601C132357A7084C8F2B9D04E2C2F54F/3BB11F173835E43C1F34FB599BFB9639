@@ -1,0 +1,68 @@
+﻿version: '3.8'
+services:
+  mssql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      SA_PASSWORD: "Your_password123"
+      ACCEPT_EULA: "Y"
+    ports:
+      - "1433:1433"
+
+  authservice:
+    build: ./src/AuthService
+    ports:
+      - "5001:80"
+    environment:
+      - "ASPNETCORE_ENVIRONMENT=Development"
+      - "ConnectionStrings__AuthDb=Server=mssql,1433;Database=AuthDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True;"
+
+  riyarep:
+    build: .
+    ports:
+      - "5000:80"
+    depends_on:
+      - authservice
+
+  employeeservice:
+    build: ./src/EmployeeService
+    ports:
+      - "5002:80"
+    environment:
+      - "ASPNETCORE_ENVIRONMENT=Development"
+      - "ConnectionStrings__EmployeeDb=Server=mssql,1433;Database=EmployeeDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True;"
+    depends_on:
+      - authservice
+
+  migrate:
+    image: mcr.microsoft.com/dotnet/sdk:10.0
+    depends_on:
+      - mssql
+    volumes:
+      - ./:/workspace
+    working_dir: /workspace
+    entrypoint: ["/bin/bash", "-c", "dotnet tool install --global dotnet-ef --version 8.* || true; export PATH=~/.dotnet/tools:$PATH; dotnet ef database update --project src/AuthService --startup-project src/AuthService || true; dotnet ef database update --project src/EmployeeService --startup-project src/EmployeeService || true; sleep 2"]
+
+  ocelot:
+    image: "microsoft/ocelot:latest"
+    ports:
+      - "8000:80"
+    volumes:
+      - ./ocelot:/app
+    depends_on:
+      - authservice
+      - employeeservice
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+
+networks:
+  default:
+    driver: bridge

@@ -1,0 +1,5 @@
+﻿<Solution>
+  <Project Path="RiyaEBMS.Tests/RiyaEBMS.Tests.csproj" />
+  <Project Path="RiyaEBMS/RiyaEBMS.csproj" />
+</Solution>
+

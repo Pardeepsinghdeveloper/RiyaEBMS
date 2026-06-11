@@ -1,0 +1,54 @@
+﻿using Microsoft.EntityFrameworkCore;
+using Serilog;
+
+var builder = WebApplication.CreateBuilder(args);
+
+Log.Logger = new LoggerConfiguration()
+    .ReadFrom.Configuration(builder.Configuration)
+    .Enrich.FromLogContext()
+    .WriteTo.Console()
+    .CreateLogger();
+
+builder.Host.UseSerilog();
+
+builder.Services.AddControllers();
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
+builder.Services.AddDbContext<EmployeeDbContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("EmployeeDb")));
+
+// MediatR, AutoMapper, FluentValidation would be registered here
+
+var app = builder.Build();
+
+if (app.Environment.IsDevelopment())
+{
+    app.UseDeveloperExceptionPage();
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+
+app.UseHttpsRedirection();
+
+app.UseAuthorization();
+
+app.MapControllers();
+
+app.Run();
+
+public class EmployeeDbContext : DbContext
+{
+    public EmployeeDbContext(DbContextOptions<EmployeeDbContext> options) : base(options) { }
+    public DbSet<Employee> Employees => Set<Employee>();
+}
+
+public class Employee
+{
+    public int Id { get; set; }
+    public string FirstName { get; set; } = default!;
+    public string LastName { get; set; } = default!;
+    public string Role { get; set; } = "Employee";
+    public string Branch { get; set; } = "Mumbai";
+    public bool IsDeleted { get; set; }
+}
